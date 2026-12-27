@@ -2,7 +2,7 @@
 export type Me = {
   id: string;
   email: string;
-  role: "mentor" | "student";
+  role: "mentor" | "student" | "admin";
   approval_status: "not_required" | "pending" | "approved" | "rejected";
 };
 
